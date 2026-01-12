@@ -1,18 +1,23 @@
-# React + Vite
+E-commerce Componentes Custom - React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este es mi primer proyecto de la clase de Programación Fullstack, enfocado en el diseño e implementación de componentes reutilizables utilizando React.
 
-Currently, two official plugins are available:
+## Objetivo del Proyecto
+El objetivo principal es demostrar la comprensión del modelo de componentes de React, aplicando buenas prácticas como:
+-  Uso de "Props" para pasar datos entre componentes.
+- "Composición" de componentes.
+- Manejo de "Estado" (`useState`) para la lógica de la tienda.
+- Organización de carpetas clara y escalable.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+----
 
-## React Compiler
+## Estructura del Proyecto
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+La arquitectura se basa en la separación de responsabilidades:
 
-Note: This will impact Vite dev & build performances.
+  - App.jsx: El "corazón" de la aplicación donde se integran todas las piezas.
+  - ProductList: Componente contenedor que gestiona el estado de los productos y los recorre.
+  - ProductCard: Componente visual que recibe información del producto y la muestra.
+  - Button: Un componente 100% reutilizable que cambia de estilo según la propiedad `variant`.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
